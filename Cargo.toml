@@ -41,7 +41,7 @@ vetis-smol = { version = "0.1.2-beta.4", features = [
 
 [dev-dependencies]
 deboa = { version = "0.1.5" }
-deboa-smol = { version = "0.1.4", default-features = false, features = [
+deboa-smol = { version = "0.2.0", default-features = false, features = [
   "http2",
   #"http3",
   "rust-tls",
